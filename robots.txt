@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://conor-coder.github.io/uk-side-hustles-2026/sitemap.xml
