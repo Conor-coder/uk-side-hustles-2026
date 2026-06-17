@@ -10,14 +10,14 @@
   --primary-dark:  #15803d;
   --accent:        #22c55e;
   --accent-warm:   #86efac;
-  --bg:            #071a08;
-  --bg-2:          #0d1f0e;
+  --bg:            #111827;
+  --bg-2:          #1f2937;
   --surface:       rgba(255, 255, 255, 0.055);
   --surface-hover: rgba(255, 255, 255, 0.095);
   --border:        rgba(255, 255, 255, 0.10);
   --border-focus:  rgba(22, 163, 74, 0.45);
-  --text:          #eeffee;
-  --text-muted:    rgba(238, 255, 238, 0.55);
+  --text:          #f0f4f8;
+  --text-muted:    rgba(240, 244, 248, 0.55);
   --radius:        14px;
   --radius-lg:     22px;
   --radius-xl:     32px;
@@ -76,7 +76,7 @@ section { padding: 110px 0; }
   border-bottom: 1px solid transparent;
 }
 .nav.scrolled {
-  background: rgba(7, 26, 8, 0.88);
+  background: rgba(17, 24, 39, 0.88);
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
   border-bottom-color: var(--border);
@@ -122,7 +122,7 @@ section { padding: 110px 0; }
   text-align: center;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(-50deg, #071a08, #0a2e0a, #06221a, #071a08, #0a2e12);
+  background: linear-gradient(-50deg, #111827, #1a2234, #111827, #0f1929, #111827);
   background-size: 500% 500%;
   animation: gradientShift 14s ease infinite;
   padding: 140px 28px 100px;
@@ -432,7 +432,7 @@ footer { padding: 72px 0 32px; border-top: 1px solid var(--border); }
 /* ============ ARTICLE ============ */
 .article-header {
   padding: 130px 28px 80px;
-  background: linear-gradient(-50deg, #071a08, #0a2e0a, #061a08, #071a08);
+  background: linear-gradient(-50deg, #111827, #1a2234, #111827, #0f1929);
   background-size: 400% 400%;
   animation: gradientShift 14s ease infinite;
   position: relative;
@@ -470,7 +470,7 @@ footer { padding: 72px 0 32px; border-top: 1px solid var(--border); }
 /* ============ ABOUT / LEGAL ============ */
 .about-header {
   padding: 130px 28px 80px;
-  background: linear-gradient(-50deg, #071a08, #0a2e0a, #061a08, #071a08);
+  background: linear-gradient(-50deg, #111827, #1a2234, #111827, #0f1929);
   background-size: 400% 400%;
   animation: gradientShift 14s ease infinite;
   position: relative;
@@ -517,7 +517,7 @@ footer { padding: 72px 0 32px; border-top: 1px solid var(--border); }
   box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
 }
 .form-input::placeholder, .form-textarea::placeholder { color: var(--text-muted); }
-.form-select option { background: #0a1e0a; color: var(--text); }
+.form-select option { background: #1f2937; color: var(--text); }
 .form-textarea { resize: vertical; min-height: 150px; line-height: 1.6; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 
@@ -526,7 +526,7 @@ footer { padding: 72px 0 32px; border-top: 1px solid var(--border); }
   position: fixed;
   bottom: 0; left: 0; right: 0;
   z-index: 9999;
-  background: rgba(7, 26, 8, 0.96);
+  background: rgba(17, 24, 39, 0.96);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border-top: 1px solid var(--border);
@@ -574,7 +574,7 @@ footer { padding: 72px 0 32px; border-top: 1px solid var(--border); }
     gap: 18px;
     position: fixed;
     top: 0; left: 0; right: 0;
-    background: rgba(7, 26, 8, 0.97);
+    background: rgba(17, 24, 39, 0.97);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
     padding: 90px 32px 40px;
